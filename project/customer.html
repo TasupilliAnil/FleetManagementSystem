@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>Customer Access | Fleet Management System</title>
+    
+    <link rel="stylesheet" href="css/styles.css"> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/customer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-bar">
+            <div class="logo">Fleet Management System</div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="customer.html" class="active">Customer</a></li>
+                    <li><a href="driver.html">Driver</a></li>
+                    <li><a href="manager.html">Manager</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+            <nav class="utility-nav">
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="customer-hero-section bg-primary text-white py-5 mb-5 position-relative">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="display-3 fw-bold mb-3">Your Journey Starts Here.</h1>
+                    <p class="lead">Access seamless booking, manage trips, and track your ride in real-time.</p>
+                    <div class="d-flex mt-4">
+                        <span class="badge text-bg-warning fs-6 me-3"><i class="fas fa-route me-2"></i>Route Optimized</span>
+                        <span class="badge text-bg-warning fs-6"><i class="fas fa-lock me-2"></i>Secure Access</span>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center d-none d-md-block">
+                    <div class="customer-icon-large shadow-lg">
+                        <img src="assets/customer-icon.png" alt="Customer Icon" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+    <main class="customer-main bg-white d-flex justify-content-center py-5">
+        
+        <div class="card shadow-lg p-4 bg-white access-card" style="max-width: 450px; width: 100%;">
+            <h2 class="text-center customer-text mb-4 fw-bold">Customer Booking Access</h2>
+
+            <ul class="nav nav-pills nav-fill mb-4 custom-tab-nav" id="pills-tab-customer" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="login-tab-customer" data-bs-toggle="pill" data-bs-target="#login-customer" type="button" role="tab" aria-controls="login-customer" aria-selected="true">Login</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="register-tab-customer" data-bs-toggle="pill" data-bs-target="#register-customer" type="button" role="tab" aria-controls="register-customer" aria-selected="false">Register</button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="pills-tabContent-customer">
+                
+                <div class="tab-pane fade show active" id="login-customer" role="tabpanel" aria-labelledby="login-tab-customer">
+                    <h3 class="h5 mb-3 text-center text-muted">Sign in to book your trip</h3>
+                    <form action="booking.html" method="GET"> 
+                        <div class="mb-3">
+                            <label for="login-email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="login-email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="login-password" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="login-password" name="password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 customer-btn">Login & Book</button>
+                    </form>
+                </div>
+
+                <div class="tab-pane fade" id="register-customer" role="tabpanel" aria-labelledby="register-tab-customer">
+                    <h3 class="h5 mb-3 text-center text-muted">Create a new account</h3>
+                    <form>
+                        <div class="mb-3">
+                            <label for="reg-name" class="form-label">Full Name</label>
+                            <input ty pe="text" class="form-control" id="reg-name" name="fullname" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="reg-phone" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="reg-phone" name="phone" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="reg-email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="reg-email" name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="reg-password" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="reg-password" name="password" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="reg-confirm-password" class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" id="reg-confirm-password" name="confirm_password" required>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100 secondary-btn">Register Account</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+/*
+ * File: styles.css
+ * Location: css/styles.css
+ * Purpose: Global styles, Header, Bootstrap Carousel Overrides, and Role Card Visuals
+ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- 🌟 Header and Navigation Bar Styles --- */
+.header {
+    background-color: #4b0082; /* Deep Indigo color */
+    color: white;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #ffc107; /* Accent color */
+}
+
+.main-nav ul, .utility-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li a, .utility-nav li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+.main-nav li a:hover, 
+.utility-nav li a:hover, 
+.main-nav li a.active {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* --- 🖼️ Bootstrap Carousel Overrides (FIXED IMAGES) --- */
+.carousel-section {
+    position: relative;
+    padding-top: 50px; 
+}
+
+/* IMPORTANT: Enforces the fixed height for the Bootstrap Carousel container */
+.custom-carousel-height {
+    height: 400px;
+    overflow: hidden; 
+    border-radius: 8px; 
+}
+
+.custom-carousel-height .carousel-item img {
+    height: auto;
+    width: 100%; 
+    object-fit: cover !important; /* Forces the image to cover the entire 400px high area */
+    object-position: center !important; /* Keeps the center of the image visible */
+}
+
+/* --- 📝 Project Description Section Styles --- */
+.main-heading {
+    font-size: 2em;
+    color: #4b0082;
+}
+
+/* --- 👥 User Role Cards Section Styles --- */
+
+/* Reset hover and box-shadow styles overridden by Bootstrap */
+.role-card {
+    transition: transform 0.3s;
+    border: none; /* Remove default card border */
+}
+
+.role-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2) !important; /* Enhanced shadow on hover */
+}
+
+.role-icon-box {
+    height: 150px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-left-radius: inherit;
+    border-top-right-radius: inherit;
+}
+
+.role-icon-box img {
+    max-width: 80px; 
+    height: auto;
+    object-fit: contain;
+}
+
+/* Role Card Theme Colors */
+.customer-color {
+    background: linear-gradient(135deg, #1e90ff, #3cb371); /* Blue-green gradient */
+}
+.driver-color {
+    background-color: #ff8c00; /* Orange */
+}
+.manager-color {
+    background-color: #4b0082; /* Deep indigo */
+}
+
+/* View Button Styling Override */
+.role-view-btn {
+    transition: background-color 0.3s;
+    background-color: #343a40 !important; /* Override Bootstrap dark background */
+}
+
+.role-view-btn:hover {
+    background-color: #ffc107 !important; /* Yellow accent on hover */
+    color: #333 !important;
+}
